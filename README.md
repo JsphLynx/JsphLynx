@@ -8,7 +8,7 @@ Soy licenciado en Administración y Dirección de Empresas y tengo un máster en
 
 **Áreas de interés profesional** · Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
 
-**Herramientas y aplicaciones
+**Herramientas y aplicaciones**
 
 | Perfil | Herramientas y uso principal |
 | --- | --- |
