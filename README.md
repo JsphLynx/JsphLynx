@@ -4,7 +4,13 @@
 
 # Analítica de Negocio | Ciencia de Datos | Ingeniería de Datos | Ingeniería de Inteligencia Artificial
 
-Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
+Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. En cada proyecto, trabajo con las personas que conocen el proceso y con quienes toman las decisiones para identificar y definir el problema de negocio. Con ellas acuerdo el alcance, los requisitos y los criterios de éxito. A partir de ahí, formulo las preguntas que el análisis debe responder para orientar una decisión concreta.
+
+La ingeniería de datos conecta esas preguntas con información fiable. Identifico las fuentes, defino qué representa cada registro y diseño las relaciones entre ellos. Con SQL, PostgreSQL y Python preparo procesos de carga, transformación y validación. Compruebo claves, fechas e importes, trato los datos ausentes y conservo el origen y el historial de los cambios. Así, quien consulta un indicador puede seguirlo hasta los registros que lo sustentan y comprobar cómo se calculó.
+
+Sobre esa base, desarrollo aplicaciones y cuadros de mando para analizar costes, actividad y rendimiento. En ciencia de datos, exploro patrones y preparo series temporales para evaluar modelos predictivos con la información disponible en el momento de cada decisión.
+
+En ingeniería de inteligencia artificial, mi objetivo es integrar modelos en procesos de negocio para automatizar tareas y apoyar decisiones. Defino qué puede resolver el sistema, cuándo debe intervenir una persona y con qué criterio se evaluará el resultado.
 
 ## Área de Interés Profesional
 
