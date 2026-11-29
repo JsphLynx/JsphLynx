@@ -6,9 +6,9 @@
 
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
-**Áreas de interés profesional** · Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
+**Áreas de Interés Profesional** · Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
 
-**Herramientas y aplicaciones**
+**Herramientas y Aplicaciones**:
 
 | Perfil | Herramientas y uso principal |
 | --- | --- |
@@ -19,7 +19,7 @@ Soy licenciado en Administración y Dirección de Empresas y tengo un máster en
 
 </details>
 
-## Proyectos destacados
+## Proyectos Destacados
 
 ### [Obras y Servicios de Santurtzi](https://github.com/JsphLynx/Obras-Servicios-Stz-Proyectos)
 
@@ -39,7 +39,7 @@ Soy licenciado en Administración y Dirección de Empresas y tengo un máster en
 
 [Consultar la metodología de cálculo](https://github.com/JsphLynx/StzKulturAdi-Santurtziko-Kultur-Adierazleak/blob/main/docs/DATOS_Y_METODOLOGIA.md) · [Reproducir el caso de San Juan](https://github.com/JsphLynx/StzKulturAdi-Santurtziko-Kultur-Adierazleak#un-caso-reproducible-san-juan)
 
-## Otros proyectos
+## Otros Proyectos
 
 | Proyecto | Qué puedes revisar |
 | --- | --- |
