@@ -2,7 +2,7 @@
   <img src="assets/portada.jpg" alt="Datos, conocimiento e impacto. Transformar datos en valor." width="100%">
 </p>
 
-# Joseph · Analítica de negocio y ciencia de datos
+# Joseph · Analítica de Negocio y Ciencia de Datos
 
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
