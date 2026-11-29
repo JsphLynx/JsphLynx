@@ -6,11 +6,11 @@
 
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
-**Áreas de Interés Profesional**:
+# Área de Interés Profesional
 
 Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
 
-**Herramientas y Aplicaciones**:
+# Herramientas y Aplicaciones
 
 | Perfil | Herramientas principales y para qué se utilizan |
 | --- | --- |
