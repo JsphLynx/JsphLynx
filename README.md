@@ -7,7 +7,22 @@
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
 **Áreas de interés profesional** · Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
-**Herramientas** · SQL y PostgreSQL para modelado relacional, Python y R para análisis, Power BI y Excel con Power Pivot para reporting.
+
+## Herramientas y aplicaciones
+
+Trabajo con **SQL y PostgreSQL** para relacionar contratos, facturas y pagos, y con **Python y pandas** para preparar series temporales de maquinaria. Mi formación en análisis incluye **R**, **Excel con Power Pivot** y **Power BI** para explorar datos, definir indicadores y comunicar resultados.
+
+<details>
+<summary><strong>Herramientas de referencia por perfil profesional</strong></summary>
+
+| Perfil | Herramientas y uso principal |
+| --- | --- |
+| **Analista de datos** | **SQL** para consultar y cruzar registros. **Excel y Power Query** para conciliar y depurar datos. **Power Pivot y DAX** para definir medidas. **Power BI** para presentar indicadores en cuadros de mando. |
+| **Científico de datos** | **Python con pandas y NumPy** para preparar datos. **R** para análisis estadístico. **Matplotlib y seaborn** para explorar distribuciones y anomalías. **scikit-learn** para entrenar modelos, validarlos y comparar su rendimiento. |
+| **Ingeniero de datos** | **SQL y PostgreSQL** para diseñar tablas, relaciones y restricciones. **Python** para extraer y cargar datos. **dbt** para transformar y probar datos en el almacén. **Apache Airflow** para programar y supervisar flujos. **Apache Spark** para procesamiento distribuido. |
+| **Ingeniero de inteligencia artificial** | **Python y PyTorch** para desarrollar redes neuronales. **Hugging Face Transformers** para adaptar modelos preentrenados. **FastAPI y Docker** para ofrecer inferencia mediante una API y distribuir el servicio. **MLflow** para registrar experimentos y evaluar aplicaciones de IA generativa. |
+
+</details>
 
 ## Proyectos destacados
 
