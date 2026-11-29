@@ -8,12 +8,7 @@ Soy licenciado en Administración y Dirección de Empresas y tengo un máster en
 
 **Áreas de interés profesional** · Analítica de Negocio, Ciencia de Datos, Ingeniería de Datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
 
-## Herramientas y aplicaciones
-
-Trabajo con **SQL y PostgreSQL** para relacionar contratos, facturas y pagos, y con **Python y pandas** para preparar series temporales de maquinaria. Mi formación en análisis incluye **R**, **Excel con Power Pivot** y **Power BI** para explorar datos, definir indicadores y comunicar resultados.
-
-<details>
-<summary><strong>Herramientas de referencia por perfil profesional</strong></summary>
+**Herramientas y aplicaciones
 
 | Perfil | Herramientas y uso principal |
 | --- | --- |
