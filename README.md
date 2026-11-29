@@ -6,7 +6,7 @@
 
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
-**Áreas de interés profesional** · Analítica de negocio, Ciencia, Ingeniería de datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
+**Áreas de interés profesional** · Analítica de Negocio, Ciencia, Ingeniería de datos e Ingeniería de Inteligencia Artificial y Automatización de Procesos.  
 **Herramientas** · SQL y PostgreSQL para modelado relacional, Python y R para análisis, Power BI y Excel con Power Pivot para reporting.
 
 ## Proyectos destacados
