@@ -2,7 +2,7 @@
   <img src="assets/portada.jpg" alt="Datos, conocimiento e impacto. Transformar datos en valor." width="100%">
 </p>
 
-# Analítica de Negocio - Ciencia de Datos - Ingeniería de Datos - Ingeniería de Inteligencia Artificial
+# Analítica de Negocio | Ciencia de Datos | Ingeniería de Datos | Ingeniería de Inteligencia Artificial
 
 Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. Diseño modelos de datos y aplicaciones para responder preguntas de gestión. En mis proyectos documento qué decisión se quiere tomar, qué datos la sustentan y cómo comprobar el resultado.
 
