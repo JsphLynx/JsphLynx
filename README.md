@@ -4,7 +4,9 @@
 
 # Analítica de Negocio | Ciencia de Datos | Ingeniería de Datos | Ingeniería de Inteligencia Artificial
 
-Soy licenciado en Administración y Dirección de Empresas y tengo un máster en Finanzas. En cada proyecto, trabajo con las personas que conocen el proceso y con quienes toman las decisiones para identificar y definir el problema de negocio. Con ellas acuerdo el alcance, los requisitos y los criterios de éxito. A partir de ahí, formulo las preguntas que el análisis debe responder para orientar una decisión concreta.
+Soy titulado en Administración y Dirección de Empresas con una Maestría en Finanzas, Becas con Certificados Profesionales de Google como Analista de Datos y de IBM como Científico de Datos. Durante los últimos años he desarrollado una sólida trayectoria en la gestión, control y análisis empresarial: automatizar procesos, desarrollar, implementar, administrar y analizar eficazmente, a través de la transformación digital, mejorando la productividad, el rendimiento de las Empresas y la toma de decisiones empresariales.
+
+En cada proyecto, trabajo con las personas que conocen el proceso y con quienes toman las decisiones para identificar y definir el problema de negocio. Con ellas acuerdo el alcance, los requisitos y los criterios de éxito. A partir de ahí, formulo las preguntas que el análisis debe responder para orientar una decisión concreta.
 
 La ingeniería de datos conecta esas preguntas con información fiable. Identifico las fuentes, defino qué representa cada registro y diseño las relaciones entre ellos. Con SQL, PostgreSQL y Python preparo procesos de carga, transformación y validación. Compruebo claves, fechas e importes, trato los datos ausentes y conservo el origen y el historial de los cambios. Así, quien consulta un indicador puede seguirlo hasta los registros que lo sustentan y comprobar cómo se calculó.
 
