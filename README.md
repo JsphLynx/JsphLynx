@@ -10,7 +10,7 @@ En cada proyecto, trabajo con las personas que conocen el proceso y con quienes 
 
 La Ingeniería de Datos conecta esas preguntas con información fiable. Identifico las fuentes, defino qué representa cada registro y diseño las relaciones entre ellos. Con SQL, PostgreSQL y Python se preparan procesos de carga, transformación y validación. Compruebo claves, fechas e importes, trato los datos ausentes y se conserva el origen y el historial de los cambios. Así, quien consulta un indicador puede seguirlo hasta los registros que lo sustentan y comprobar cómo se calculó.
 
-Sobre esa base, desarrollo aplicaciones y cuadros de mando para analizar costes, actividad y rendimiento. En Ciencia de Datos, exploro patrones y preparo series temporales para evaluar modelos predictivos con la información disponible en el momento de cada decisión.
+Sobre esa base, desarrollo aplicaciones y cuadros de mando para analizar costes, actividad y rendimiento. En Ciencia de Datos, se exploran patrones y series temporales para evaluar modelos predictivos con la información disponible en el momento de cada decisión.
 
 En Ingeniería de Inteligencia Artificial, mi objetivo es integrar modelos en procesos de negocio para automatizar tareas y apoyar decisiones. Defino qué puede resolver el sistema, cuándo debe intervenir una persona y con qué criterio se evaluará el resultado.
 
