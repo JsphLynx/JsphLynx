@@ -4,7 +4,7 @@
 
 # Analítica de Negocio | Ciencia de Datos | Ingeniería de Datos | Ingeniería de Inteligencia Artificial
 
-Soy titulado en Administración y Dirección de Empresas con una Maestría en Finanzas, Becas con Certificados Profesionales de Google como Analista de Datos y de IBM como Científico de Datos. Durante los últimos años desarrollé una sólida trayectoria en la gestión, control y análisis empresarial: automatizar procesos, implementar, administrar y analizar eficazmente, a través de la transformación digital, mejorando la productividad, el rendimiento de las Empresas y la toma de decisiones empresariales.
+Soy titulado en Administración y Dirección de Empresas con una Maestría en Finanzas, Becas con Certificados Profesionales de Google como Analista de Datos y de IBM como Científico de Datos. Durante los últimos años desarrollé una sólida trayectoria en la gestión, control y análisis empresarial: automatizar procesos, implementar, administrar y analizar, a través de la transformación digital, mejorando la productividad, el rendimiento de las Empresas y la toma de decisiones empresariales.
 
 En cada proyecto, trabajo con las personas que conocen el proceso y con quienes toman las decisiones para identificar y definir el problema de negocio. Con ellas acuerdo el alcance, los requisitos y los criterios de éxito. A partir de ahí, formulo las preguntas que el Análisis de Datos debe responder para orientar una decisión concreta.
 
