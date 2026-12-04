@@ -12,7 +12,7 @@ La Ingeniería de Datos conecta esas preguntas con información fiable. Identifi
 
 Sobre esa base, desarrollo aplicaciones y cuadros de mando para analizar costes, actividad y rendimiento. En Ciencia de Datos, se exploran patrones y series temporales para evaluar modelos predictivos con la información disponible en el momento de cada decisión.
 
-En Ingeniería de Inteligencia Artificial, mi objetivo es integrar modelos en procesos de negocio para automatizar tareas y apoyar decisiones. Defino qué puede resolver el sistema, cuándo debe intervenir una persona y con qué criterio se evaluará el resultado.
+En Ingeniería de Inteligencia Artificial, mi objetivo es integrar modelos en procesos de negocio para automatizar tareas y apoyar decisiones. Definir qué puede resolver el sistema, cuándo debe intervenir una persona y con qué criterio se evaluará el resultado.
 
 ## Área de Interés Profesional
 
